@@ -102,6 +102,14 @@
         "Collaboration quotidienne en anglais pour la coordination technique et le suivi du backlog avec des équipes distribuées.",
         "Intégration et déploiement continu via GitLab CI et Jenkins, garantissant la stabilité des livraisons.",
         "Stack : Java, Spring Boot, Angular, TypeScript, GitLab, Jenkins."
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "TypeScript",
+        "GitLab",
+        "Jenkins"
       ]
     },
     {
