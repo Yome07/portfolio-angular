@@ -91,6 +91,20 @@
   ],
   "experiences": [
     {
+      "role": "Développeur full stack (alternance)",
+      "company": "BNP Paribas",
+      "location": "Montreuil",
+      "start": "2025-09-01",
+      "end": "",
+      "tasks": [
+        "Développement de fonctionnalités Full Stack pour l'application d'administration des comptes Connexis Cash, en environnement Agile et international (Paris, Pologne, Hong Kong).",
+        "Réalisation de User Stories transverses (Front-end Angular et Back-end Spring Boot), notamment sur le module de gestion des cartes de crédit pour la filiale marocaine.",
+        "Collaboration quotidienne en anglais pour la coordination technique et le suivi du backlog avec des équipes distribuées.",
+        "Intégration et déploiement continu via GitLab CI et Jenkins, garantissant la stabilité des livraisons.",
+        "Stack : Java, Spring Boot, Angular, TypeScript, GitLab, Jenkins."
+      ]
+    },
+    {
       "role": "Webmaster développeur",
       "company": "La Vie Ouvrière",
       "location": "Montreuil",
