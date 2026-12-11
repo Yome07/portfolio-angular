@@ -12,7 +12,7 @@
     <div class="mb-8">
       <div class="flex flex-col xl:flex-row justify-center items-center gap-4">
         <!-- Menu de navigation -->
-        <nav class="flex nowrap bg-cyan-950 rounded p-1">
+        <nav class="cv-tabs flex nowrap bg-cyan-950 rounded p-1">
           <button
             (click)="selectSection('skills')"
             [class]="
@@ -74,23 +74,23 @@
 
     <!-- Contenu des sections -->
     <div class="cv-content">
-      @if (activeSection() === 'skills') {
-        <div class="fade-in">
-          <app-skills></app-skills>
-        </div>
-      }
+      <div class="cv-panel fade-in" [class.hidden]="!isSectionActive('skills')">
+        <app-skills></app-skills>
+      </div>
 
-      @if (activeSection() === 'experience') {
-        <div class="fade-in">
-          <app-experience></app-experience>
-        </div>
-      }
+      <div
+        class="cv-panel fade-in"
+        [class.hidden]="!isSectionActive('experience')"
+      >
+        <app-experience></app-experience>
+      </div>
 
-      @if (activeSection() === 'education') {
-        <div class="fade-in">
-          <app-education></app-education>
-        </div>
-      }
+      <div
+        class="cv-panel fade-in"
+        [class.hidden]="!isSectionActive('education')"
+      >
+        <app-education></app-education>
+      </div>
     </div>
   </div>
 </section>

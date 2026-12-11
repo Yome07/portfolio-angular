@@ -5,7 +5,7 @@ import {
   Input,
   inject,
   signal,
-  OnInit,
+  afterNextRender,
   OnDestroy,
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
@@ -19,7 +19,7 @@ import { environment } from '../../../environments/environment';
   templateUrl: './menu.component.html',
   styleUrl: './menu.component.scss',
 })
-export class MenuComponent implements OnInit, OnDestroy {
+export class MenuComponent implements OnDestroy {
   readonly dataService = inject(DataService);
   readonly socialLinks = toSignal(this.dataService.getSocialList());
   readonly profile = toSignal(this.dataService.getProfile());
@@ -29,21 +29,19 @@ export class MenuComponent implements OnInit, OnDestroy {
 
   activeSection = signal<string>('hero');
 
-  ngOnInit() {
-    this.setupScrollListener();
-  }
-
-  ngOnDestroy() {
-    window.removeEventListener('scroll', this.handleScroll);
-  }
-
-  private setupScrollListener() {
-    window.addEventListener('scroll', this.handleScroll.bind(this), {
-      passive: true,
+  constructor() {
+    afterNextRender(() => {
+      window.addEventListener('scroll', this.handleScroll, { passive: true });
     });
   }
 
-  private handleScroll() {
+  ngOnDestroy() {
+    if (typeof window !== 'undefined') {
+      window.removeEventListener('scroll', this.handleScroll);
+    }
+  }
+
+  private readonly handleScroll = () => {
     const sections = ['home', 'portfolio', 'cv', 'contact'];
     const scrollPosition = window.scrollY + 100; // Offset pour la détection
 
@@ -61,7 +59,7 @@ export class MenuComponent implements OnInit, OnDestroy {
         }
       }
     }
-  }
+  };
 
   scrollToSection(sectionId: string) {
     const element = document.getElementById(sectionId);
