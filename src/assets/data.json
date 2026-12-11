@@ -36,6 +36,7 @@
         "HTML5",
         "CSS3",
         "JavaScript",
+        "TypeScript",
         "Angular",
         "Bootstrap",
         "Tailwind CSS"
@@ -110,13 +111,17 @@
       "location": "Montreuil",
       "start": "2025-09-01",
       "end": "",
-      "tasks": [
-        "Développement de fonctionnalités Full Stack pour l'application Connexis Cash, en environnement Agile et international (Paris, Pologne, Hong Kong).",
-        "Réalisation de User Stories transverses (Front-end Angular et Back-end Spring Boot), notamment sur le module de gestion des cartes de crédit pour la filiale marocaine.",
-        "Collaboration quotidienne en anglais pour la coordination technique et le suivi du backlog avec des équipes distribuées.",
-        "Intégration et déploiement continu via GitLab CI et Jenkins, garantissant la stabilité des livraisons.",
-        "Stack : Java, Spring Boot, Angular, TypeScript, GitLab, Jenkins."
+      "cv": true,
+      "cvHighlights": [
+        "Développé des fonctionnalités de bout en bout pour une application bancaire, en intervenant sur le front-end Angular et le back-end Java / Spring Boot.",
+        "Participé à l’intégration et au déploiement continus avec GitLab CI et Jenkins.",
+        "Collaboré quotidiennement en anglais avec les équipes de Paris, de Pologne et de Hong Kong pour la coordination technique et le suivi du backlog."
       ],
+      "star": {
+        "situation": "Développement d’une application bancaire dans un environnement agile et international, avec des équipes à Paris, en Pologne et à Hong Kong.",
+        "task": "Réaliser des fonctionnalités qui mobilisent le front-end et le back-end, et contribuer au suivi du backlog.",
+        "action": "J’ai développé des user stories en Angular et Spring Boot, collaboré quotidiennement en anglais avec les équipes et participé à l’intégration et au déploiement continus avec GitLab CI et Jenkins."
+      },
       "skills": [
         "Java",
         "Spring Boot",
@@ -132,11 +137,18 @@
       "location": "Montreuil",
       "start": "2023-01-01",
       "end": "2024-09-01",
-      "tasks": [
-        "Webmaster du site de la revue La Vie Ouvrière, nvo.fr.",
-        "Remettre en état le site, maintenir le CMS Wordpres et les plugins, et améliorer l'expérience utilisateur. Restauré les fonctionnalités défaillantes, mis à jour WordPress et les plugins, et modifié le thème pour optimiser l'UX.",
-        "Site pleinement fonctionnel, améliorations UX visibles, et meilleure navigation pour les utilisateurs."
+      "cv": true,
+      "cvHighlights": [
+        "Rétabli les fonctionnalités défaillantes de nvo.fr, le site de la revue La Vie Ouvrière.",
+        "Assuré la maintenance du site en mettant à jour WordPress et ses extensions.",
+        "Adapté le thème WordPress pour améliorer la navigation sur le site."
       ],
+      "star": {
+        "situation": "Le site nvo.fr, qui publie la revue La Vie Ouvrière, présentait des fonctionnalités défaillantes.",
+        "task": "Remettre le site en état, assurer sa maintenance et améliorer la navigation.",
+        "action": "J’ai corrigé les fonctionnalités défaillantes, mis à jour WordPress et ses extensions, et adapté le thème.",
+        "result": "Le site a retrouvé ses fonctionnalités et la navigation a été améliorée."
+      },
       "skills": ["WordPress", "PHP", "HTML", "CSS"]
     },
     {
@@ -145,12 +157,18 @@
       "location": "Marseille",
       "start": "2016-06-01",
       "end": "2021-12-01",
-      "tasks": [
-        "Chargé de projets web pour la plateforme de publication numérique de revues et de livres scientifiques OpenEdition.",
-        "Assurer la mise en place des sites des nouvelles revues et contribuer aux refontes UX/UI des plateformes.",
-        "Participation au projet de refonte du moteur de recherche search.openedition.org et corrections de templates PHP pour les sites de revues.",
-        "Amélioration de l'expérience utilisateur des interfaces et mise en ligne efficace par la création d'une maquette générique pour toutes les nouvelles revues."
+      "cv": true,
+      "cvHighlights": [
+        "Accompagné la mise en ligne de nouvelles revues scientifiques et conçu une maquette réutilisable pour leurs sites.",
+        "Contribué à la refonte du moteur de recherche OpenEdition en réalisant le cahier des charges et les maquettes fonctionnelles.",
+        "Corrigé des modèles PHP utilisés par les sites de revues."
       ],
+      "star": {
+        "situation": "OpenEdition publie des revues et des livres scientifiques en ligne.",
+        "task": "Mettre en place les sites des nouvelles revues et contribuer à la refonte des interfaces de la plateforme.",
+        "action": "J’ai contribué à la refonte du moteur de recherche, corrigé des modèles PHP et conçu une maquette générique pour les nouvelles revues.",
+        "result": "La maquette a facilité la mise en ligne des nouvelles revues."
+      },
       "skills": [
         "HTML",
         "CSS",
@@ -166,12 +184,12 @@
       "location": "Marseille",
       "start": "2014-06-01",
       "end": "2016-05-01",
-      "tasks": [
-        "Gestion et mise à jour du site web sous WordPress.",
-        "Assurer la maintenance et l'ajout de contenu.",
-        "Mise en place d'une newsletter et gestion d'une crise après un piratage, incluant la restauration du site et le renforcement de la sécurité.",
-        "Mise en place de la Newsletter réussie et continuité de service restaurée après le piratage."
-      ],
+      "star": {
+        "situation": "L’association gérait son site sous WordPress. Le site a subi un piratage pendant la mission.",
+        "task": "Maintenir le site, publier des contenus, lancer une newsletter et rétablir le service après l’incident.",
+        "action": "J’ai mis en place la newsletter, restauré le site et renforcé sa sécurité.",
+        "result": "La newsletter a été lancée et le service rétabli."
+      },
       "skills": ["WordPress", "HTML", "CSS", "PHP"]
     },
     {
@@ -180,11 +198,12 @@
       "location": "Marseille",
       "start": "2014-04-01",
       "end": "2014-05-01",
-      "tasks": [
-        "Chargé de concevoir un site web avec un CMS.",
-        "Élaboration des wireframes et maquettes, installation de WordPress, création d'un thème sur mesure, suivi de la mise en ligne et formation de l'équipe.",
-        "Site opérationnel et autonome pour la librairie."
-      ],
+      "star": {
+        "situation": "La librairie souhaitait disposer d’un site qu’elle pourrait gérer avec un CMS.",
+        "task": "Concevoir le site, accompagner sa mise en ligne et former l’équipe à son utilisation.",
+        "action": "J’ai réalisé les maquettes, installé WordPress, créé un thème sur mesure et formé l’équipe.",
+        "result": "La librairie disposait d’un site opérationnel qu’elle pouvait gérer en autonomie."
+      },
       "skills": ["WordPress", "HTML", "CSS", "PHP", "Wireframes"]
     },
     {
@@ -193,10 +212,11 @@
       "location": "Marseille",
       "start": "2014-02-01",
       "end": "2014-03-01",
-      "tasks": [
-        "Intégration de la page d'accueil d'un site web",
-        "Développement d'une rubrique en PHP"
-      ],
+      "star": {
+        "situation": "Stage de webmaster intégrateur chez Silex Taille Numérique.",
+        "task": "Intégrer la page d’accueil d’un site et développer une rubrique.",
+        "action": "J’ai intégré la page d’accueil en HTML et CSS et développé la rubrique en PHP."
+      },
       "skills": ["HTML", "CSS", "PHP"]
     },
     {
@@ -205,9 +225,11 @@
       "location": "Marseille",
       "start": "2013-03-01",
       "end": "2014-01-01",
-      "tasks": [
-        "Cours d'informatique pour public sénior : Initiation et Bases, Suite bureautique Open Office, Picasa, Windows 8 et Mac OS, Navigation web"
-      ]
+      "star": {
+        "situation": "Formation informatique destinée à un public senior.",
+        "task": "Initier les participants à l’informatique et aux usages courants du numérique.",
+        "action": "J’ai animé des cours sur la bureautique avec OpenOffice, la gestion de photos avec Picasa, l’utilisation de Windows 8 et de macOS, et la navigation web."
+      }
     },
     {
       "role": "Animateur multimédia",
@@ -215,10 +237,11 @@
       "location": "Aix-en-Provence",
       "start": "2011-09-01",
       "end": "2013-02-01",
-      "tasks": [
-        "Multimédia : Refonte du site web sous CMS Joomla, Création de documents de communication, Rédaction et publication du journal interne",
-        "Animation : Gestion de la salle multimédia, Aide à l'utilisation du matériel informatique, aide à la création de CV, participation à la vie du foyer"
-      ],
+      "star": {
+        "situation": "Le foyer disposait d’une salle multimédia et de supports de communication internes.",
+        "task": "Animer la salle multimédia, accompagner les résidents et contribuer à la communication du foyer.",
+        "action": "J’ai refondu le site sous Joomla, créé des supports de communication, rédigé et publié le journal interne, et aidé les résidents à utiliser le matériel et à préparer leur CV."
+      },
       "skills": ["Joomla", "HTML", "CSS", "PHP"]
     },
     {
@@ -227,27 +250,28 @@
       "location": "Marseille",
       "start": "2008-09-01",
       "end": "2011-08-01",
-      "tasks": [
-        "Multimédia : Mise à jour du site web, Réalisation d'un film promotionnel du collège, Montage sous Final Cut, Création de documents de communication, plaquettes, affiches, etc.",
-        "Informatique : Gestion de la salle informatique du collège, Assistance aux élèves et professeurs dans l'utilisation du matériel informatique et multimédia, Animation du club informatique"
-      ]
+      "star": {
+        "situation": "Le collège disposait d’une salle informatique et d’un club informatique.",
+        "task": "Accompagner les élèves et les enseignants dans leurs usages numériques et contribuer à la communication du collège.",
+        "action": "J’ai géré la salle informatique, animé le club, mis à jour le site et créé des supports de communication, dont un film promotionnel monté avec Final Cut."
+      }
     }
   ],
   "trainings": [
     {
-      "year": 2022,
+      "year": "2022",
       "title": "Titre professionnel Concepteur Développeur d'Applications",
       "institution": "Afpa, Paris",
       "details": [
         "Conception : Merise, UML",
-        "Développement front-end : HTML, CSS, Javascript (jQuery)",
-        "Développement back-end et POO : Java, JEE, Springboot",
+        "Développement front-end : HTML, CSS, JavaScript (jQuery)",
+        "Développement back-end et POO : Java, JEE, Spring Boot",
         "Bases de données : SQL, MySQL",
         "Maquettage, Sécurité, Gestion de projet"
       ]
     },
     {
-      "year": 2016,
+      "year": "2016",
       "title": "Certificat professionnel programmation de sites web",
       "institution": "CNAM - Aix‑en‑Provence",
       "details": [
@@ -259,16 +283,16 @@
       ]
     },
     {
-      "year": 2007,
+      "year": "2007",
       "title": "Licence professionnelle Convergence Internet et Audiovisuel Numérique",
       "institution": "Université Rennes 2",
       "details": [
-        "Internet: HTML et CSS, Initiation à Flash, Javascript, Création de 2 sites",
+        "Internet: HTML et CSS, Initiation à Flash, JavaScript, Création de 2 sites",
         "Multimédia : Image, son, vidéo numériques, Analyse cinéma, Conduite de projet, Réalisation vidéo"
       ]
     },
     {
-      "year": 2003,
+      "year": "2003",
       "title": "Certificat en Journalisme",
       "institution": "Université de Montréal",
       "details": [
@@ -279,7 +303,7 @@
       ]
     },
     {
-      "year": 1999,
+      "year": "1999",
       "title": "DEUG Mathématiques, Informatique Appliquées aux Sciences",
       "institution": "Université Grenoble 1",
       "details": []
@@ -289,13 +313,13 @@
     {
       "title": "Evento",
       "subtitle": "Application web de gestion d'évènements",
-      "year": 2025,
-      "description": "Conception et développement d'une application web en formation chez Isika. Technologies utilisées : UML, C# (framework Asp.net), HTML, CSS, Bootsprap. Développement en mode Agile. Versioning sous git.",
+      "year": "2025",
+      "description": "Conception et développement d'une application web en formation chez Isika. Technologies utilisées : UML, C# (framework ASP.NET), HTML, CSS, Bootstrap. Développement en mode Agile. Gestion de versions avec Git.",
       "link": "https://github.com/Yome07/Evento",
       "technologies": [
         "UML",
         "C#",
-        "Asp.net",
+        "ASP.NET",
         "HTML",
         "CSS",
         "Bootstrap",
@@ -306,25 +330,25 @@
     {
       "title": "Géoloc Photos",
       "subtitle": "Application web de publication de photos",
-      "year": 2022,
-      "description": "Conception et développement de l'application en formation à l'Afpa. Technologies utilisées : UML, Java, HTML, CSS, Javascript, bibliothèque JS Leaflet",
+      "year": "2022",
+      "description": "Conception et développement de l'application en formation à l'Afpa. Technologies utilisées : UML, Java, HTML, CSS, JavaScript, bibliothèque JS Leaflet",
       "link": "https://github.com/Yome07/geolocPhotos/",
       "technologies": [
         "UML",
         "Java",
         "HTML",
         "CSS",
-        "Javascript",
+        "JavaScript",
         "Leaflet",
-        "Springboot"
+        "Spring Boot"
       ],
       "imagePath": "images/geolocPhotos.png"
     },
     {
       "title": "OpenEdition Search",
       "subtitle": "Moteur de recherche de la plateforme openedition.org",
-      "year": "2017 - 2018",
-      "description": "chargé de projet de la refonte du site, réalisation du cahier des charges et des wireframes. Site en React JS réalisé par un prestataire externe.",
+      "year": "2017–2018",
+      "description": "chargé de projet de la refonte du site, réalisation du cahier des charges et des wireframes. Site en React réalisé par un prestataire externe.",
       "link": "https://search.openedition.org",
       "technologies": ["Wireframes", "Cahier des charges"],
       "imagePath": "images/OpenEditionSearch.png"
@@ -332,7 +356,7 @@
     {
       "title": "Transit Librairie",
       "year": "2014",
-      "description": "Site réalisé sous CMS Wordpress, création du thème.",
+      "description": "Site réalisé sous CMS WordPress, création du thème.",
       "link": "https://web.archive.org/web/20141218095606/http://transit-librairie.org/",
       "technologies": ["WordPress", "HTML", "CSS", "PHP"],
       "imagePath": "images/transit.jpg"
@@ -341,16 +365,16 @@
       "title": "Les promenades sonores",
       "subtitle": "un site de Radio Grenouille",
       "year": "2014",
-      "description": "Intégration de la page d'accueil à partir d'une maquette Photoshop. HTML5 - CSS3 - Javascript / Jquery - Site responsive",
+      "description": "Intégration de la page d'accueil à partir d'une maquette Photoshop. HTML5 - CSS3 - JavaScript / JQuery - Site responsive",
       "link": "https://web.archive.org/web/20140528101625/http://www.promenades-sonores.com/",
-      "technologies": ["HTML5", "CSS3", "Javascript", "Jquery"],
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JQuery"],
       "imagePath": "images/promenades.png"
     },
     {
       "title": "Radiolab",
       "subtitle": "un site de Radio Grenouille",
       "year": "2014",
-      "description": "Développement d'une rubrique de ce site sous le CMS Wordpress - Php.",
+      "description": "Développement d'une rubrique de ce site sous le CMS WordPress - PHP.",
       "link": "https://web.archive.org/web/20141003183011/http://radiolab.fr/",
       "technologies": ["WordPress", "PHP", "HTML", "CSS"],
       "imagePath": "images/radiolab.png"

@@ -5,6 +5,8 @@
 /tmp
 /out-tsc
 /bazel-out
+/cv.tex
+/resume.json
 
 # Node
 /node_modules

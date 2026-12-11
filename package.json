@@ -6,9 +6,12 @@
     "start": "ng serve",
     "build": "ng build --configuration=production",
     "build:prod": "ng build --configuration=production",
+    "build:resume": "node scripts/build-resume.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "build:resume:tex": "npm run build:resume && node scripts/build-resume-tex.mjs",
+    "build:resume:pdf": "mkdir -p tmp && pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=tmp cv.tex"
   },
   "private": true,
   "dependencies": {
