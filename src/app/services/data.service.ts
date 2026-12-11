@@ -21,12 +21,9 @@ export class DataService {
   private http = inject(HttpClient);
 
   private getData<T>(endpoint: string): Observable<T> {
-    if (environment.production) {
-      return this.http
-        .get<Record<string, T>>(`${environment.apiUrl}`)
-        .pipe(map((data) => data[endpoint] as T));
-    }
-    return this.http.get<T>(`${environment.apiUrl}/${endpoint}`);
+    return this.http
+      .get<Record<string, T>>(environment.apiUrl)
+      .pipe(map((data) => data[endpoint] as T));
   }
 
   getProfile(): Observable<Profile> {
