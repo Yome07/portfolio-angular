@@ -32,18 +32,40 @@
             </h3>
           </div>
 
-          <!-- Liste des tâches -->
           <div class="mb-6">
-            <ul class="tasks-list">
-              @for (task of experience.tasks; track task) {
-                <li class="task-item mb-6 leading-relaxed mb-3 pl-6 relative">
-                  <span class="absolute left-0 top-0.5 text-emerald-300 text-xs"
-                    >▶</span
-                  >
-                  {{ task }}
-                </li>
-              }
-            </ul>
+            @if (experience.star; as star) {
+              <dl class="space-y-3 leading-relaxed">
+                <div>
+                  <dt class="font-semibold text-emerald-300">Situation</dt>
+                  <dd>{{ star.situation }}</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-emerald-300">Tâche</dt>
+                  <dd>{{ star.task }}</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-emerald-300">Action</dt>
+                  <dd>{{ star.action }}</dd>
+                </div>
+                @if (star.result; as result) {
+                  <div>
+                    <dt class="font-semibold text-emerald-300">Résultat</dt>
+                    <dd>{{ result }}</dd>
+                  </div>
+                }
+              </dl>
+            } @else {
+              <ul class="tasks-list">
+                @for (task of experience.tasks; track task) {
+                  <li class="task-item mb-6 leading-relaxed mb-3 pl-6 relative">
+                    <span class="absolute left-0 top-0.5 text-emerald-300 text-xs"
+                      >▶</span
+                    >
+                    {{ task }}
+                  </li>
+                }
+              </ul>
+            }
           </div>
 
           <!-- Badges des compétences -->

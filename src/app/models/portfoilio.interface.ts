@@ -42,7 +42,13 @@ export interface Experience {
   location: string;
   start: string;
   end?: string;
-  tasks: string[];
+  tasks?: string[];
+  star?: {
+    situation: string;
+    task: string;
+    action: string;
+    result?: string;
+  };
   skills?: string[]; // Liste de tags pour les compétences utilisées
 }
 

@@ -117,13 +117,11 @@
         "Participé à l’intégration et au déploiement continus avec GitLab CI et Jenkins.",
         "Collaboré quotidiennement en anglais avec les équipes de Paris, de Pologne et de Hong Kong pour la coordination technique et le suivi du backlog."
       ],
-      "tasks": [
-        "Développement de fonctionnalités Full Stack pour l'application Connexis Cash, en environnement Agile et international (Paris, Pologne, Hong Kong).",
-        "Réalisation de User Stories transverses (Front-end Angular et Back-end Spring Boot), notamment sur le module de gestion des cartes de crédit pour la filiale marocaine.",
-        "Collaboration quotidienne en anglais pour la coordination technique et le suivi du backlog avec des équipes distribuées.",
-        "Intégration et déploiement continu via GitLab CI et Jenkins, garantissant la stabilité des livraisons.",
-        "Stack : Java, Spring Boot, Angular, TypeScript, GitLab, Jenkins."
-      ],
+      "star": {
+        "situation": "Développement d’une application bancaire dans un environnement agile et international, avec des équipes à Paris, en Pologne et à Hong Kong.",
+        "task": "Réaliser des fonctionnalités qui mobilisent le front-end et le back-end, et contribuer au suivi du backlog.",
+        "action": "J’ai développé des user stories en Angular et Spring Boot, collaboré quotidiennement en anglais avec les équipes et participé à l’intégration et au déploiement continus avec GitLab CI et Jenkins."
+      },
       "skills": [
         "Java",
         "Spring Boot",
@@ -145,11 +143,12 @@
         "Assuré la maintenance du site en mettant à jour WordPress et ses extensions.",
         "Adapté le thème WordPress pour améliorer la navigation sur le site."
       ],
-      "tasks": [
-        "Webmaster du site de la revue La Vie Ouvrière, nvo.fr.",
-        "Remettre en état le site, maintenir le CMS WordPress et les plugins, et améliorer l'expérience utilisateur. Restauré les fonctionnalités défaillantes, mis à jour WordPress et les plugins, et modifié le thème pour optimiser l'UX.",
-        "Site pleinement fonctionnel, améliorations UX visibles, et meilleure navigation pour les utilisateurs."
-      ],
+      "star": {
+        "situation": "Le site nvo.fr, qui publie la revue La Vie Ouvrière, présentait des fonctionnalités défaillantes.",
+        "task": "Remettre le site en état, assurer sa maintenance et améliorer la navigation.",
+        "action": "J’ai corrigé les fonctionnalités défaillantes, mis à jour WordPress et ses extensions, et adapté le thème.",
+        "result": "Le site a retrouvé ses fonctionnalités et la navigation a été améliorée."
+      },
       "skills": ["WordPress", "PHP", "HTML", "CSS"]
     },
     {
@@ -164,12 +163,12 @@
         "Contribué à la refonte du moteur de recherche OpenEdition en réalisant le cahier des charges et les maquettes fonctionnelles.",
         "Corrigé des modèles PHP utilisés par les sites de revues."
       ],
-      "tasks": [
-        "Chargé de projets web pour la plateforme de publication numérique de revues et de livres scientifiques OpenEdition.",
-        "Assurer la mise en place des sites des nouvelles revues et contribuer aux refontes UX/UI des plateformes.",
-        "Participation au projet de refonte du moteur de recherche search.openedition.org et corrections de templates PHP pour les sites de revues.",
-        "Amélioration de l'expérience utilisateur des interfaces et mise en ligne efficace par la création d'une maquette générique pour toutes les nouvelles revues."
-      ],
+      "star": {
+        "situation": "OpenEdition publie des revues et des livres scientifiques en ligne.",
+        "task": "Mettre en place les sites des nouvelles revues et contribuer à la refonte des interfaces de la plateforme.",
+        "action": "J’ai contribué à la refonte du moteur de recherche, corrigé des modèles PHP et conçu une maquette générique pour les nouvelles revues.",
+        "result": "La maquette a facilité la mise en ligne des nouvelles revues."
+      },
       "skills": [
         "HTML",
         "CSS",
@@ -185,12 +184,12 @@
       "location": "Marseille",
       "start": "2014-06-01",
       "end": "2016-05-01",
-      "tasks": [
-        "Gestion et mise à jour du site web sous WordPress.",
-        "Assurer la maintenance et l'ajout de contenu.",
-        "Mise en place d'une newsletter et gestion d'une crise après un piratage, incluant la restauration du site et le renforcement de la sécurité.",
-        "Mise en place de la Newsletter réussie et continuité de service restaurée après le piratage."
-      ],
+      "star": {
+        "situation": "L’association gérait son site sous WordPress. Le site a subi un piratage pendant la mission.",
+        "task": "Maintenir le site, publier des contenus, lancer une newsletter et rétablir le service après l’incident.",
+        "action": "J’ai mis en place la newsletter, restauré le site et renforcé sa sécurité.",
+        "result": "La newsletter a été lancée et le service rétabli."
+      },
       "skills": ["WordPress", "HTML", "CSS", "PHP"]
     },
     {
@@ -199,11 +198,12 @@
       "location": "Marseille",
       "start": "2014-04-01",
       "end": "2014-05-01",
-      "tasks": [
-        "Chargé de concevoir un site web avec un CMS.",
-        "Élaboration des wireframes et maquettes, installation de WordPress, création d'un thème sur mesure, suivi de la mise en ligne et formation de l'équipe.",
-        "Site opérationnel et autonome pour la librairie."
-      ],
+      "star": {
+        "situation": "La librairie souhaitait disposer d’un site qu’elle pourrait gérer avec un CMS.",
+        "task": "Concevoir le site, accompagner sa mise en ligne et former l’équipe à son utilisation.",
+        "action": "J’ai réalisé les maquettes, installé WordPress, créé un thème sur mesure et formé l’équipe.",
+        "result": "La librairie disposait d’un site opérationnel qu’elle pouvait gérer en autonomie."
+      },
       "skills": ["WordPress", "HTML", "CSS", "PHP", "Wireframes"]
     },
     {
@@ -212,10 +212,11 @@
       "location": "Marseille",
       "start": "2014-02-01",
       "end": "2014-03-01",
-      "tasks": [
-        "Intégration de la page d'accueil d'un site web",
-        "Développement d'une rubrique en PHP"
-      ],
+      "star": {
+        "situation": "Stage de webmaster intégrateur chez Silex Taille Numérique.",
+        "task": "Intégrer la page d’accueil d’un site et développer une rubrique.",
+        "action": "J’ai intégré la page d’accueil en HTML et CSS et développé la rubrique en PHP."
+      },
       "skills": ["HTML", "CSS", "PHP"]
     },
     {
@@ -224,9 +225,11 @@
       "location": "Marseille",
       "start": "2013-03-01",
       "end": "2014-01-01",
-      "tasks": [
-        "Cours d'informatique pour public sénior : Initiation et Bases, Suite bureautique Open Office, Picasa, Windows 8 et Mac OS, Navigation web"
-      ]
+      "star": {
+        "situation": "Formation informatique destinée à un public senior.",
+        "task": "Initier les participants à l’informatique et aux usages courants du numérique.",
+        "action": "J’ai animé des cours sur la bureautique avec OpenOffice, la gestion de photos avec Picasa, l’utilisation de Windows 8 et de macOS, et la navigation web."
+      }
     },
     {
       "role": "Animateur multimédia",
@@ -234,10 +237,11 @@
       "location": "Aix-en-Provence",
       "start": "2011-09-01",
       "end": "2013-02-01",
-      "tasks": [
-        "Multimédia : Refonte du site web sous CMS Joomla, Création de documents de communication, Rédaction et publication du journal interne",
-        "Animation : Gestion de la salle multimédia, Aide à l'utilisation du matériel informatique, aide à la création de CV, participation à la vie du foyer"
-      ],
+      "star": {
+        "situation": "Le foyer disposait d’une salle multimédia et de supports de communication internes.",
+        "task": "Animer la salle multimédia, accompagner les résidents et contribuer à la communication du foyer.",
+        "action": "J’ai refondu le site sous Joomla, créé des supports de communication, rédigé et publié le journal interne, et aidé les résidents à utiliser le matériel et à préparer leur CV."
+      },
       "skills": ["Joomla", "HTML", "CSS", "PHP"]
     },
     {
@@ -246,10 +250,11 @@
       "location": "Marseille",
       "start": "2008-09-01",
       "end": "2011-08-01",
-      "tasks": [
-        "Multimédia : Mise à jour du site web, Réalisation d'un film promotionnel du collège, Montage sous Final Cut, Création de documents de communication, plaquettes, affiches, etc.",
-        "Informatique : Gestion de la salle informatique du collège, Assistance aux élèves et professeurs dans l'utilisation du matériel informatique et multimédia, Animation du club informatique"
-      ]
+      "star": {
+        "situation": "Le collège disposait d’une salle informatique et d’un club informatique.",
+        "task": "Accompagner les élèves et les enseignants dans leurs usages numériques et contribuer à la communication du collège.",
+        "action": "J’ai géré la salle informatique, animé le club, mis à jour le site et créé des supports de communication, dont un film promotionnel monté avec Final Cut."
+      }
     }
   ],
   "trainings": [
