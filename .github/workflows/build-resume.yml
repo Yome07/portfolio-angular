@@ -48,14 +48,21 @@ jobs:
           npm run build
           cmp -- tmp/cv.pdf "dist/portfolio-angular/browser/$cv_filename"
 
-      - name: Créer une prévisualisation Netlify
+      - name: Déployer sur Netlify
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
         run: |
           : "${NETLIFY_AUTH_TOKEN:?Configurer le secret NETLIFY_AUTH_TOKEN dans GitHub}"
           : "${NETLIFY_SITE_ID:?Configurer le secret NETLIFY_SITE_ID dans GitHub}"
+          deploy_flags=()
+          deploy_label="Ouvrir la prévisualisation Netlify"
+          if [[ "$GITHUB_REF" == "refs/heads/main" ]]; then
+            deploy_flags+=(--prod)
+            deploy_label="Ouvrir le déploiement de production Netlify"
+          fi
           npx --yes --package netlify-cli@27.10.1 netlify deploy \
-            --no-build --dir=dist/portfolio-angular/browser --json > "$RUNNER_TEMP/netlify-deploy.json"
-          preview_url="$(jq -er '.deploy_url | select(startswith("https://"))' "$RUNNER_TEMP/netlify-deploy.json")"
-          printf '[Ouvrir la prévisualisation Netlify](%s)\n' "$preview_url" >> "$GITHUB_STEP_SUMMARY"
+            --no-build --dir=dist/portfolio-angular/browser --json "${deploy_flags[@]}" \
+            > "$RUNNER_TEMP/netlify-deploy.json"
+          deploy_url="$(jq -er '.deploy_url | select(startswith("https://"))' "$RUNNER_TEMP/netlify-deploy.json")"
+          printf '[%s](%s)\n' "$deploy_label" "$deploy_url" >> "$GITHUB_STEP_SUMMARY"
