@@ -312,6 +312,7 @@
   "project": [
     {
       "title": "Evento",
+      "cv": true,
       "subtitle": "Application web de gestion d'évènements",
       "year": "2025",
       "description": "Conception et développement d'une application web en formation chez Isika. Technologies utilisées : UML, C# (framework ASP.NET), HTML, CSS, Bootstrap. Développement en mode Agile. Gestion de versions avec Git.",
@@ -329,6 +330,7 @@
     },
     {
       "title": "Géoloc Photos",
+      "cv": true,
       "subtitle": "Application web de publication de photos",
       "year": "2022",
       "description": "Conception et développement de l'application en formation à l'Afpa. Technologies utilisées : UML, Java, HTML, CSS, JavaScript, bibliothèque JS Leaflet",
