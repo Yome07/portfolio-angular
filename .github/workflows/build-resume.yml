@@ -39,3 +39,23 @@ jobs:
           name: cv-pdf
           path: tmp/cv.pdf
           if-no-files-found: error
+
+      - name: Construire Angular avec le CV généré
+        run: |
+          cv_filename="$(node -p "require('./src/assets/data.json').profile.cv")"
+          cp -- tmp/cv.pdf "public/$cv_filename"
+          npm ci
+          npm run build
+          cmp -- tmp/cv.pdf "dist/portfolio-angular/browser/$cv_filename"
+
+      - name: Créer une prévisualisation Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          : "${NETLIFY_AUTH_TOKEN:?Configurer le secret NETLIFY_AUTH_TOKEN dans GitHub}"
+          : "${NETLIFY_SITE_ID:?Configurer le secret NETLIFY_SITE_ID dans GitHub}"
+          npx --yes --package netlify-cli@27.10.1 netlify deploy \
+            --no-build --dir=dist/portfolio-angular/browser --json > "$RUNNER_TEMP/netlify-deploy.json"
+          preview_url="$(jq -er '.deploy_url | select(startswith("https://"))' "$RUNNER_TEMP/netlify-deploy.json")"
+          printf '[Ouvrir la prévisualisation Netlify](%s)\n' "$preview_url" >> "$GITHUB_STEP_SUMMARY"
