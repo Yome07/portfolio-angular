@@ -326,7 +326,7 @@
         "Bootstrap",
         "Git"
       ],
-      "imagePath": "images/evento.png"
+      "imagePath": "images/evento.webp"
     },
     {
       "title": "Géoloc Photos",
@@ -344,7 +344,7 @@
         "Leaflet",
         "Spring Boot"
       ],
-      "imagePath": "images/geolocPhotos.png"
+      "imagePath": "images/geolocPhotos.webp"
     },
     {
       "title": "OpenEdition Search",
