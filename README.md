@@ -2,6 +2,18 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.5.
 
+## Resume and deployment
+
+The portfolio and the LaTeX resume share the data in `src/assets/data.json`. Set `cv: true` on any experience or project you want to include in the resume. The bullet points for each experience come from `cvHighlights`.
+
+```bash
+npm run build:resume:tex && npm run build:resume:pdf
+```
+
+This command generates `tmp/cv.pdf` with pdfLaTeX. On every push, GitHub Actions generates the PDF, uploads it as the `cv-pdf` artifact, and includes it in the Angular build. Pushes to `main` deploy to production on Netlify. Pushes to other branches create preview deployments.
+
+[Resume generation and deployment guide (in French)](docs/cv-et-deploiement.md)
+
 ## Development server
 
 To start a local development server, run:
