@@ -1,4 +1,6 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { DataService } from '../../services/data.service';
 import { EducationComponent } from '../education/education.component';
 import { ExperienceComponent } from '../experience/experience.component';
 import { SkillsComponent } from '../skills/skills.component';
@@ -12,6 +14,8 @@ type CVSection = 'education' | 'experience' | 'skills';
   styleUrl: './cv.component.scss',
 })
 export class CvComponent {
+  readonly profile = toSignal(inject(DataService).getProfile());
+
   // section active par défaut
   activeSection = signal<CVSection>('skills');
 
@@ -23,17 +27,5 @@ export class CvComponent {
   // Vérifier si une section est active
   isSectionActive(section: CVSection): boolean {
     return this.activeSection() === section;
-  }
-
-  // Méthode pour télécharger le CV PDF
-  downloadCV(): void {
-    const cvUrl = 'CV_developpeur_fullstack_Guillaume_Amselle_Andreux.pdf';
-    const link = document.createElement('a');
-    link.href = cvUrl;
-    link.download = 'CV_developpeur_fullstack_Guillaume_Amselle_Andreux.pdf';
-    link.target = '_blank';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
   }
 }
