@@ -11,14 +11,4 @@ import { toSignal } from '@angular/core/rxjs-interop';
 export class HeroComponent {
   readonly dataService = inject(DataService);
   readonly profile = toSignal(this.dataService.getProfile());
-
-  downloadCV(): void {
-    // Logique pour télécharger le CV
-    const link = document.createElement('a');
-    const cvPath = this.profile()?.cv
-      ? `${this.profile()!.cv}`
-      : './src/assets/test.pdf';
-    window.open(cvPath, '_blank');
-    link.click();
-  }
 }
