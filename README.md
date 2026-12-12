@@ -10,7 +10,7 @@ The portfolio and the LaTeX resume share the data in `src/assets/data.json`. Set
 npm run build:resume:tex && npm run build:resume:pdf
 ```
 
-This command generates `tmp/cv.pdf` with pdfLaTeX. On every push, GitHub Actions generates the PDF, uploads it as the `cv-pdf` artifact, and includes it in the Angular build. Pushes to `main` deploy to production on Netlify. Pushes to other branches create preview deployments.
+This command generates `tmp/cv.pdf` with pdfLaTeX. On every push, GitHub Actions restores the cached PDF or generates it if the cache is unavailable. It uploads the PDF as the `cv-pdf` artifact and includes it in the Angular build. Pushes to `main` deploy to production on Netlify. Pushes to other branches create preview deployments.
 
 [Resume generation and deployment guide (in French)](docs/cv-et-deploiement.md)
 
