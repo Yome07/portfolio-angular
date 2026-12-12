@@ -1,6 +1,6 @@
 # Génération du CV et déploiement du portfolio
 
-Le portfolio Angular et le CV LaTeX partagent les données de `src/assets/data.json`. GitHub Actions génère le PDF à partir du commit poussé, l’intègre au build Angular et envoie le résultat à Netlify. Netlify sert ensuite le site et le PDF téléchargeable.
+Le portfolio Angular et le CV LaTeX partagent les données de `src/assets/data.json`. GitHub Actions récupère le PDF en cache ou le génère à partir du commit poussé, l’intègre au build Angular et envoie le résultat à Netlify. Netlify sert ensuite le site et le PDF téléchargeable.
 
 ```mermaid
 flowchart LR
@@ -47,7 +47,7 @@ Modifie les fichiers sources pour rendre tes corrections durables. `resume.json`
 
 À chaque push, le [workflow **Générer le CV PDF**](../.github/workflows/build-resume.yml) effectue ces étapes :
 
-1. Il récupère le commit poussé, installe Node.js et TeX Live, puis génère `tmp/cv.pdf`. Le PDF est compilé une fois par exécution.
+1. Il récupère le commit poussé, installe Node.js et cherche `tmp/cv.pdf` dans le cache GitHub Actions. La clé dépend de `data.json`, des deux scripts du CV, du modèle LaTeX et de `package.json`, qui contient les commandes de génération. Si un cache correspondant est disponible, le workflow réutilise le PDF. Sinon, il installe TeX Live, compile le PDF et le met en cache à la fin de l’exécution si le job réussit.
 2. Il joint une copie du PDF sous le nom d’artefact **`cv-pdf`**. Dans GitHub, ouvre **Actions → Générer le CV PDF → l’exécution → Artifacts** pour télécharger le PDF de ce commit. Cette copie sert à la vérification depuis GitHub, y compris si une étape ultérieure échoue.
 3. Il copie le même PDF dans `public/` sous le nom `profile.cv`, puis lance `npm ci` et `npm run build`. Il vérifie avec `cmp` que le fichier présent dans `dist/portfolio-angular/browser/` est identique au PDF généré.
 4. Netlify CLI envoie ce dossier déjà construit. Sur **`main`**, l’option `--prod` publie sur **andreux.fr**. Sur les autres branches, la commande crée une prévisualisation. Le lien du déploiement apparaît dans le résumé de l’exécution.
